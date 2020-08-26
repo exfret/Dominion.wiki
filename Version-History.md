@@ -12,7 +12,7 @@
 > * You can now view other players' decks and such
 > * "info deck" changed to "info player deck" and similarly for other functions
 > * Added "info phase" to check which phase of the turn you are in
-* Preparation for version 1.1.0 (where I hopefully will introduce better card indexing than doubles)
+* Preparation for version 0.1.2 (where I hopefully will introduce better card indexing than doubles)
 
 # Version 0.1.0 (8/26/2020)
 
