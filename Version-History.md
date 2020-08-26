@@ -1,9 +1,9 @@
-# Versions 1.0.2 (8/26/2020)
+# Versions 0.1.2 (8/26/2020)
 
 * Indexing cards is now done by a vector<int> rather than by a double
 * Fixed a bug (I forget which one)
 
-# Version 1.0.1 (8/26/2020)
+# Version 0.1.1 (8/26/2020)
 
 * Fixed some bugs Jacob found
 > * You now must be in the 'buy - buy cards' phase to... well... buy cards
@@ -14,7 +14,7 @@
 > * Added "info phase" to check which phase of the turn you are in
 * Preparation for version 1.1.0 (where I hopefully will introduce better card indexing than doubles)
 
-# Version 1.0.0 (8/26/2020)
+# Version 0.1.0 (8/26/2020)
 
 * Basic simulator functionality
 > * Finished functions for buying, playing, and some other things with cards
