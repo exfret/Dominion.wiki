@@ -1,4 +1,10 @@
+# Versions 1.0.2 (8/26/2020)
+
+* Indexing cards is now done by a vector<int> rather than by a double
+* Fixed a bug (I forget which one)
+
 # Version 1.0.1 (8/26/2020)
+
 * Fixed some bugs Jacob found
 > * You now must be in the 'buy - buy cards' phase to... well... buy cards
 > * Added a check to make sure the pile you are trying to buy from exists (so the game doesn't crash)
