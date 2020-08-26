@@ -1,3 +1,13 @@
+# Version 1.0.1 (8/26/2020)
+* Fixed some bugs Jacob found
+> * You now must be in the 'buy - buy cards' phase to... well... buy cards
+> * Added a check to make sure the pile you are trying to buy from exists (so the game doesn't crash)
+* Changed around aspects of the interface
+> * You can now view other players' decks and such
+> * "info deck" changed to "info player deck" and similarly for other functions
+> * Added "info phase" to check which phase of the turn you are in
+* Preparation for version 1.1.0 (where I hopefully will introduce better card indexing than doubles)
+
 # Version 1.0.0 (8/26/2020)
 
 * Basic simulator functionality
