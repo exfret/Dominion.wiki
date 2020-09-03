@@ -1,4 +1,8 @@
-# Versions 0.1.2 (8/26/2020)
+# Version 0.1.3 (9/3/2020)
+
+* Added an event system to deal with cards from base set
+
+# Version 0.1.2 (8/26/2020)
 
 * Indexing cards is now done by a vector<int> rather than by a double
 * Fixed a bug (I forget which one)
